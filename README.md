@@ -29,24 +29,24 @@ A few sites, like TipeeeStream, still come through Streamer.bot.
 
 - **Your avatar:** VRChat through OSC, Warudo through its WebSocket, or VTube Studio through its plugin API. Each avatar app keeps its own rules, goals and tip menus, and you switch between them on the Home page.
 - **OBS:** switch scenes, show or hide sources and set text, plus a control page for going live, recording, the replay buffer, the virtual camera, volumes, filters and hotkeys
-- **Overlays:** alerts, goals, wheels, a D20, a tip menu, counters, timers, a Now playing song widget and your own HTML overlays as OBS Browser sources, with one combined overlay for NSFW sites and one for SFW sites
+- **Overlays:** alerts, goals, wheels, a D20, a coin, a tip menu, counters, timers, a chat box, a Now playing song widget and your own HTML overlays as OBS Browser sources, with one combined overlay for NSFW sites and one for SFW sites. Widgets can be exported and imported to share their look.
 - **Chat and Discord:** messages to Twitch, Kick and Joystick.TV chat, and Discord webhook posts. Mentions are disabled, so viewer text can't ping `@everyone`.
 - **In VR and the web:** notifications through XSOverlay or OVR Toolkit, and HTTP requests to other tools
 
 **Features:**
 
 - **Home:** quick connect, your avatar app, a live stream card, recent activity, and the Hide NSFW sites and Keep TipRelay running switches
-- **Rules:** a trigger, then a list of actions, with cooldowns and a queue so alerts don't overlap. A rule can watch several sites, be limited to certain viewers, or send the event's amount (bits, tip, months) to an avatar parameter. Chat rules can be limited to mods and a list of names.
-- **Goals:** chained goals that count one running total, so the next goal continues from where the last one finished
-- **Chance Games:** wheels and a D20 with sounds, driven by tips and chat commands. Number ranges on the D20 fire your rules.
-- **Now playing:** the song from Spotify or any player Windows knows about, with album art, in five styles
+- **Rules:** a trigger, then a list of actions, with cooldowns and a queue so alerts don't overlap. A rule can watch several sites, be limited to certain viewers, sub tiers or VRChat avatars, have a cooldown per viewer, or send the event's amount (bits, tip, months) to an avatar parameter. Messages can have several versions picked at random. Avatar toggles can stack their time when a rule fires again. Chat rules can be limited to mods and a list of names. Bots you list never set off rules, and repeat follows and subs from the same viewer are skipped.
+- **Goals:** chained goals that count one running total, so the next goal continues from where the last one finished. Show them on stream as long bars or round rings.
+- **Chance Games:** wheels, a D20 and a heads or tails coin with sounds, driven by tips and chat commands, each with its own history. Wheels come in five styles, full or as a half wheel peeking in from the side. Number ranges on the D20 fire your rules, and each side of the coin runs its own actions. Show any of them together in one Chance Games panel.
+- **Now playing:** the song from Spotify or any player Windows knows about, with album art, in five styles. It can also show the video playing in your VRChat world, with a guard that hides the name of private worlds.
 - **Timers:** a clock, stream uptime and subathon countdowns that tips, subs and bits add time to
 - **Tip menus:** keep a menu for each currency or site and swap which one is in use. A menu can count in money, Joystick.TV tokens, Twitch bits, Kick KICKs or subs, and it only matches tips in its own unit.
 - **Chat, Activity feed, Viewers and Stats:** every site's chat in one list, events by site with replay and search, notes on viewers, and stream recaps with optional posting to Discord
 - **Stream titles:** change your title on Twitch, Kick and Joystick.TV at once, and keep a list of saved titles
 - **Hide NSFW sites:** hides Fansly and Joystick.TV across the app, for when your screen is on stream. What shows in OBS doesn't change.
 - **Test events:** fire any event by hand, without going live
-- **Backups:** export and restore your settings and rules
+- **Settings:** pause all rules, how many events and chat messages to keep, the overlay port, and backups that export and restore your settings and rules
 - **Automatic updates:** new versions download in the background, and TipRelay never restarts by itself. The version number and a **Check for updates** button are at the bottom of the sidebar.
 
 Your settings are kept in `%APPDATA%\TipRelay\config.json`. Sign-ins and tokens are encrypted with Windows DPAPI in `secrets.bin` in the same folder. The Fansly sign-in is kept in the Fansly window's own storage on your PC.
