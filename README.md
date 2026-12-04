@@ -6,7 +6,7 @@ Installers and updates for TipRelay
 TipRelay turns stream events (tips, subs, follows, chat) into actions: VRChat, Warudo or
 VTube Studio avatar changes, OBS scene changes, on-stream alerts and goals, and Discord
 messages. It runs on your own PC, and your sign-ins stay on your PC, encrypted.
-A few sites, like TipeeeStream, still come through Streamer.bot.
+Streamer.bot is optional: only TipeeeStream and YouTube new-subscriber alerts need it.
 
 **[Download the latest version](https://github.com/xanderdigitalVT/tiprelay-releases/releases/latest)**
 
@@ -16,13 +16,13 @@ A few sites, like TipeeeStream, still come through Streamer.bot.
 
 - **Twitch:** follows, subs, resubs, gift subs, bits, Power-ups, Hype Trains, raids, channel-point redemptions and chat
 - **Kick:** chat, follows, subs, gifted subs, KICKs and reward redemptions, through your own free relay on Cloudflare
-- **YouTube:** chat, Super Chats, Super Stickers, new members, milestones and gifted memberships, read from your public live page like a signed-out viewer. No sign-in, and it never posts. Streamer.bot works as a backup.
+- **YouTube:** chat, Super Chats, Super Stickers, new members, milestones and gifted memberships, read from your public live page like a signed-out viewer. No sign-in, and it never posts. New-subscriber alerts need Streamer.bot (optional), since YouTube's chat doesn't show them.
 - **TikTok:** chat, gifts, follows and subscriptions, read from your public LIVE page the same way
 - **Fansly:** tips, subs and chat, read from Fansly's own page in a window. This connection is unofficial and only reads, so TipRelay sends nothing to your chat.
 - **Joystick.TV:** tips with tip-menu items, follows, subs, resubs, gift subs and chat
 - **Ko-fi, Fourthwall and Throne:** tips, orders, memberships and wishlist gifts, through your relay. Each post is checked, so fakes don't count.
 - **StreamElements and Streamlabs:** tips and donations, with amount and currency
-- **Streamer.bot:** TipeeeStream and other sites it connects to, plus Fansly and YouTube as a backup. An event that comes through both only counts once.
+- **Streamer.bot (optional):** you don't need it for any of the sites above. Only TipeeeStream and YouTube new-subscriber alerts come through it, and it can also be a backup for Fansly and YouTube. An event that comes through both only counts once.
 - **OBS and VRChat:** OBS going live, recording, scene changes and mutes, and (if you turn it on) your VRChat avatar's toggles and contacts can trigger rules too
 
 **Actions go out to:**
@@ -68,7 +68,7 @@ Set up only what you use. Each row on the Connections page opens its own setting
 - **Joystick.TV:** create a bot application on joystick.tv with redirect URL `http://127.0.0.1/callback`, then paste its Client ID and click **Connect Joystick.TV**. A public app stays signed in for 4 hours at a time, and a confidential app with its client secret lasts 10 days.
 - **Ko-fi, Fourthwall and Throne:** set up the relay (part 1 of `relay\SETUP.txt` in the zip), then paste the address from each site's settings into that site and save its token, secret or username.
 - **StreamElements or Streamlabs:** paste your StreamElements JWT token or Streamlabs Socket API token and click **Connect**.
-- **Streamer.bot:** connect the site in Streamer.bot first, then follow the steps in TipRelay's Streamer.bot settings, which give you a script to copy in.
+- **Streamer.bot (optional):** only if you use TipeeeStream, want YouTube new-subscriber alerts or want a backup. Connect the site in Streamer.bot first, then follow the steps in TipRelay's Streamer.bot settings, which give you a script to copy in.
 - **OBS:** in OBS, go to **Tools → WebSocket Server Settings** and turn it on, then copy the port and password to TipRelay's OBS settings.
 - **VRChat:** open the Action Menu, go to **Options → OSC** and turn on **Enabled**.
 - **Warudo:** choose Warudo as your avatar app, then add an **On WebSocket Action** node to a blueprint for each action name your rules send.
