@@ -29,13 +29,13 @@ Streamer.bot is optional: only TipeeeStream and YouTube new-subscriber alerts ne
 
 - **Your avatar:** VRChat through OSC, Warudo through its WebSocket, or VTube Studio through its plugin API. Each avatar app keeps its own rules, goals and tip menus, and you switch between them on the Home page.
 - **OBS:** switch scenes, show or hide sources and set text, plus a control page for going live, recording, the replay buffer, the virtual camera, volumes, filters and hotkeys
-- **Overlays:** alerts, goals, wheels, a D20, a coin, a tip menu, counters, timers, a chat box, a Now playing song widget and your own HTML overlays as OBS Browser sources, with one combined overlay for NSFW sites and one for SFW sites. Widgets can be exported and imported to share their look.
+- **Overlays:** alerts, goals, wheels, a D20, a coin, a tip menu, counters, timers, a chat box in several styles with site logos, a top supporters board, a Now playing song widget and your own HTML overlays as OBS Browser sources, with one combined overlay for NSFW sites and one for SFW sites. Every overlay is listed on one page, with its settings a click away. Widgets can be exported and imported to share their look.
 - **Chat and Discord:** messages to Twitch, Kick and Joystick.TV chat, and Discord webhook posts. Mentions are disabled, so viewer text can't ping `@everyone`.
 - **In VR and the web:** notifications through XSOverlay or OVR Toolkit, and HTTP requests to other tools
 
 **Features:**
 
-- **Home:** quick connect, your avatar app, a live stream card, recent activity, and the Hide NSFW sites and Keep TipRelay running switches
+- **Home:** quick connect, your avatar app, a live stream card, recent activity, the Hide NSFW sites and Keep TipRelay running switches, and a **Pre-stream check** that shows what's connected and which sign-ins run out soon. If a sign-in stops working, TipRelay tells you right away.
 - **Rules:** a trigger, then a list of actions, with cooldowns and a queue so alerts don't overlap. A rule can watch several sites, be limited to certain viewers, sub tiers or VRChat avatars, have a cooldown per viewer, or send the event's amount (bits, tip, months) to an avatar parameter. Messages can have several versions picked at random. Avatar toggles can stack their time when a rule fires again. Chat rules can be limited to mods and a list of names. Bots you list never set off rules, and repeat follows and subs from the same viewer are skipped.
 - **Goals:** chained goals that count one running total, so the next goal continues from where the last one finished. Show them on stream as long bars or round rings.
 - **Chance Games:** wheels, a D20 and a heads or tails coin with sounds, driven by tips and chat commands, each with its own history. Wheels come in five styles, full or as a half wheel peeking in from the side. Number ranges on the D20 fire your rules, and each side of the coin runs its own actions. Show any of them together in one Chance Games panel.
@@ -49,7 +49,7 @@ Streamer.bot is optional: only TipeeeStream and YouTube new-subscriber alerts ne
 - **Settings:** pause all rules, how many events and chat messages to keep, the overlay port, and backups that export and restore your settings and rules
 - **Automatic updates:** new versions download in the background, and TipRelay never restarts by itself. The version number and a **Check for updates** button are at the bottom of the sidebar.
 
-Your settings are kept in `%APPDATA%\TipRelay\config.json`. Sign-ins and tokens are encrypted with Windows DPAPI in `secrets.bin` in the same folder. The Fansly sign-in is kept in the Fansly window's own storage on your PC.
+Your settings are kept in `%APPDATA%\TipRelay\config.json`. Sign-ins and tokens are encrypted with Windows DPAPI in `secrets.bin` in the same folder. With Stay signed in, the Fansly sign-in is encrypted there too.
 
 ## Install
 
